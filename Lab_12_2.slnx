@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Lab_12_2/Lab_12_2.vcxproj" />
+  <Project Path="UnitTest_12_2/UnitTest_12_2.vcxproj" />
+</Solution>
